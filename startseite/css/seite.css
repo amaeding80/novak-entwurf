@@ -1,4 +1,4 @@
-/* Entwurf Startseite Novak - eigene Seite, gleiche Farben wie die Analyse */
+/* Entwurf Startseite Novak */
 
 /* Schrift lokal (Fraunces, OFL) */
 @font-face {
@@ -177,7 +177,7 @@ section[id] { scroll-margin-top: 76px; }
   font-size: .86rem;
   color: var(--grau);
 }
-/* Häkchen - auch für die Qualis unten */
+/* Häkchen */
 .hero-trust li, .quali li { position: relative; padding-left: 20px; }
 .hero-trust li::before, .quali li::before {
   content: "";
@@ -241,8 +241,6 @@ section[id] { scroll-margin-top: 76px; }
   box-shadow: 0 10px 24px -10px rgba(160,17,47,.55);
 }
 .btn-primaer:hover { background: var(--bordeaux-dunkel); color: #fff; }
-.btn-primaer::after { content: "\2192"; transition: transform .3s ease; }
-.btn-primaer:hover::after { transform: translateX(4px); }
 .btn-rahmen { border-color: var(--bordeaux); color: var(--bordeaux); background: transparent; }
 .btn-rahmen:hover { background: var(--beige); }
 
@@ -358,7 +356,7 @@ a.kurs { color: var(--text); text-decoration: none; }
 .angebot h3 { font-size: 1.15rem; }
 .angebot p { font-size: .95rem; color: var(--grau); }
 
-/* Über mich - ohne Bild, Text links, Qualis rechts */
+/* Über mich */
 .ueber {
   display: grid;
   grid-template-columns: 1.3fr 1fr;
@@ -406,7 +404,7 @@ a.kurs { color: var(--text); text-decoration: none; }
   text-decoration: none;
   box-shadow: var(--schatten);
 }
-/* kleines Play-Dreieck, kein Icon-Font */
+/* Play-Dreieck */
 .blog-liste a::before {
   content: "";
   flex: none;
@@ -504,7 +502,7 @@ a.kurs { color: var(--text); text-decoration: none; }
 }
 .fuss nav a:hover { color: var(--bordeaux); }
 
-/* ---------- Beispiel-Kursseite ---------- */
+/* Beispiel-Kursseite */
 .kurs-seite { padding: 28px 0 clamp(56px, 8vw, 96px); background: linear-gradient(180deg, var(--beige-hell), var(--weiss) 420px); }
 .zurueck {
   display: inline-block;
@@ -645,7 +643,7 @@ a.kurs { color: var(--text); text-decoration: none; }
 .js .reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s ease, transform .7s ease; }
 .js .reveal.sichtbar { opacity: 1; transform: none; }
 
-/* ---------- Responsive ---------- */
+/* Responsive */
 
 /* 9 Menüpunkte passen erst ab ca. 1180px, drunter Burger */
 @media (max-width: 1180px) {
@@ -744,14 +742,13 @@ a.kurs { color: var(--text); text-decoration: none; }
   .willkommen picture { flex: none; }
   .willkommen img { width: 90px; margin: 0; }
 
-  /* Handy: Foto oben, nicht höher als ~420px */
   .blog-liste { grid-template-columns: 1fr; }
   .anfrage { padding: 22px 18px 24px; }
   .anfrage .btn { width: 100%; }
   .adresse { padding: 22px 20px 14px; }
 }
 
-/* Handy: Kurse + Therapie-Kacheln als Wisch-Leiste, nächste Karte schaut rein */
+/* Handy: Kacheln als Wisch-Leiste */
 @media (max-width: 720px) {
   .wisch-liste {
     display: flex;
@@ -778,7 +775,7 @@ a.kurs { color: var(--text); text-decoration: none; }
   }
   .kurs:hover { transform: none; }
   .kurs > *:not(.kurs-bild) { margin-left: 8px; margin-right: 8px; }
-  .kurs-bild { grid-row: auto; aspect-ratio: 2 / 1; min-height: 0; margin: 0 0 12px; } /* 3:1 war zu flach */
+  .kurs-bild { grid-row: auto; aspect-ratio: 2 / 1; min-height: 0; margin: 0 0 12px; }
   .kurs .mehr-link { align-self: flex-start; margin-top: auto; }
 
   .wisch-hinweis {
@@ -795,7 +792,7 @@ a.kurs { color: var(--text); text-decoration: none; }
   .wisch-hinweis:hover { color: var(--bordeaux); }
 }
 
-/* Nachtrag: ganz kleine Handys */
+/* ganz kleine Handys */
 @media (max-width: 360px) {
   .hero-titel { font-size: 1.6rem; }
   .logo-name { font-size: 1.12rem; }
@@ -803,7 +800,7 @@ a.kurs { color: var(--text); text-decoration: none; }
   .btn { padding: 12px 18px; }
 }
 
-/* Handy quer - Kopf nicht kleben lassen, sonst bleibt kaum Platz */
+/* Handy quer: Kopf nicht festkleben */
 @media (max-height: 500px) and (orientation: landscape) {
   .kopf { position: static; }
   .menue { max-height: none; }
