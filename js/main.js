@@ -1,4 +1,6 @@
 // Kontaktdaten - hier ändern, gilt für alle Buttons auf der Seite
+// kein Analytics, keine Cookies
+console.log('Hallo im Quelltext. Gebaut von Alex (praxisecht.de). Wenn irgendwo was klemmt, einfach kurz schreiben: anfrage@praxisecht.de');
 var KONTAKT_MAIL = 'anfrage@praxisecht.de';
 var WHATSAPP_NR = '4917643433973';
 var WA_TEXT = 'Hallo Herr Mäding, ich habe mir Ihre Analyse zu meiner Website angesehen und hätte gern mehr Informationen.';
