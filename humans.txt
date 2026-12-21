@@ -1,0 +1,10 @@
+/* TEAM */
+	Alexander Maeding
+	Muenchen
+	Site: praxisecht.de
+	Contact: anfrage@praxisecht.de
+
+/* SITE */
+	Stand: Dezember 2026
+	Language: German
+	Doctype: HTML5

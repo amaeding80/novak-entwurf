@@ -1,6 +1,7 @@
 /* Entwurf Novak - Analyse-Seite */
 
 /* Schrift lokal (Fraunces, OFL) - kein Google Fonts */
+/* kein Tracking, kein Cookie-Banner */
 @font-face {
   font-family: "Fraunces";
   src: url("../fonts/fraunces-latin-400-normal.woff2") format("woff2");
@@ -838,6 +839,7 @@ section[id] { scroll-margin-top: 64px; }
 }
 
 /* Handy hoch */
+/* am Handy ruhige Abstände und gut lesbare Schrift */
 @media (max-width: 720px) {
   .ausblick { padding: 28px 18px; margin-top: 40px; }
   .ausblick .btn { width: 100%; }
