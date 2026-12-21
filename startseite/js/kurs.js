@@ -9,7 +9,7 @@ var KURSE = {
     fakten: [
       ['Format', 'Online-Kurs bequem und stressfrei von zu Hause aus'],
       ['Termine', '7./14./21./28. Dezember + 10. Januar 2027'],
-      ['Uhrzeit', '19–21 Uhr'],
+      ['Uhrzeit', '19-21 Uhr'],
       ['Gruppe', 'Begrenzt auf 5 Personen'],
       ['Voraussetzung', 'Ausfüllen des Anamnese- und Anmeldebogens vor Beginn']
     ],
@@ -31,16 +31,16 @@ var KURSE = {
     fakten: [
       ['Format', 'Online-Live-Kurs, per Audio aufgezeichnet'],
       ['Termine', '7.1., 21.1., 4.2., 18.2., 4.3., 18.3., 1.4.2027'],
-      ['Uhrzeit', '19:00–21:00 Uhr']
+      ['Uhrzeit', '19:00-21:00 Uhr']
     ],
     inhalte: [
-      'Das Fundament – Traumatherapie & Nervensystem',
-      'Die Präsenz – Achtsamkeit, Atmung & Mentale Klarheit',
-      'Die Abgrenzung – Grenzziehung & Energiemanagement',
-      'Die Abwehrkraft – Darmgesundheit & Mikrobiom',
-      'Die Energie – Nährstoffversorgung & Biochemie',
-      'Die Langlebigkeit – Funktionelle Bewegung & Longevity',
-      'Die Integration – Q&A, Transfer & Offene Fragen'
+      'Das Fundament - Traumatherapie & Nervensystem',
+      'Die Präsenz - Achtsamkeit, Atmung & Mentale Klarheit',
+      'Die Abgrenzung - Grenzziehung & Energiemanagement',
+      'Die Abwehrkraft - Darmgesundheit & Mikrobiom',
+      'Die Energie - Nährstoffversorgung & Biochemie',
+      'Die Langlebigkeit - Funktionelle Bewegung & Longevity',
+      'Die Integration - Q&A, Transfer & Offene Fragen'
     ]
   }
 };
@@ -75,7 +75,7 @@ var KURSE = {
     if (k.extra) { $('z-extra').textContent = k.extra; $('z-extra').hidden = false; }
     document.querySelectorAll('.js-start').forEach(function (el) { el.textContent = k.start; });
     document.querySelectorAll('.js-titel').forEach(function (el) { el.textContent = k.titel; });
-    document.title = k.titel + ' – Pavithra Novak (Beispiel-Kursseite)';
+    document.title = k.titel + ' - Pavithra Novak (Beispiel-Kursseite)';
     aktTitel = k.titel;
     // Menü: Resilienz-Kurs markieren statt Buteyko
     if (m[1] === 'resilienz') {
@@ -92,7 +92,7 @@ var KURSE = {
   }
   s1.addEventListener('submit', function (e) {
     e.preventDefault();
-    $('z-name').textContent = $('b-name').value.trim() || '–';
+    $('z-name').textContent = $('b-name').value.trim() || '-';
     $('z-zahlung').textContent = s1.querySelector('input[name=zahlung]:checked').value === 'online' ? 'Online' : 'Per Überweisung';
     zeige(s2);
   });

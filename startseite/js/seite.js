@@ -53,7 +53,7 @@
   var form = document.getElementById('anfrage-form');
   var hinweis = document.getElementById('hinweis');
   if (!form) return;
-  // Nachtrag: Warteliste-Link wählt das Anliegen gleich vor
+  // Warteliste-Link setzt das Anliegen
   document.querySelectorAll('[data-anliegen]').forEach(function (a) {
     a.addEventListener('click', function () {
       form.querySelector('select').value = a.getAttribute('data-anliegen');
@@ -69,7 +69,7 @@
   });
 })();
 
-// Wisch-Leisten auf dem Handy (Kurse + Therapie) - Hinweis drunter umschalten, auch klickbar
+// Wisch-Leisten auf dem Handy, Hinweis umschalten
 document.querySelectorAll('.wisch-hinweis').forEach(function (btn) {
   var liste = document.getElementById(btn.getAttribute('aria-controls'));
   if (!liste) return;
@@ -77,7 +77,7 @@ document.querySelectorAll('.wisch-hinweis').forEach(function (btn) {
     return liste.scrollLeft + liste.clientWidth >= liste.scrollWidth - 8;
   }
   function update() {
-    btn.textContent = amEnde() ? '\u2190 zurück' : 'nach rechts wischen \u2192';
+    btn.textContent = amEnde() ? 'zurück' : 'nach rechts wischen';
   }
   var t;
   liste.addEventListener('scroll', function () {

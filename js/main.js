@@ -50,7 +50,7 @@ var MAIL_BETREFF = 'Website-Analyse pavithranovak.net';
   });
 })();
 
-// Wisch-Leiste im Beispiel (Handy) - gleiche Logik wie startseite/js/seite.js
+// Wisch-Leiste im Beispiel auf dem Handy
 document.querySelectorAll('.wisch-hinweis').forEach(function (btn) {
   var liste = document.getElementById(btn.getAttribute('aria-controls'));
   if (!liste) return;
@@ -58,7 +58,7 @@ document.querySelectorAll('.wisch-hinweis').forEach(function (btn) {
     return liste.scrollLeft + liste.clientWidth >= liste.scrollWidth - 8;
   }
   function update() {
-    btn.textContent = amEnde() ? '\u2190 zurück' : 'nach rechts wischen \u2192';
+    btn.textContent = amEnde() ? 'zurück' : 'nach rechts wischen';
   }
   var t;
   liste.addEventListener('scroll', function () {
@@ -91,7 +91,7 @@ document.querySelectorAll('.wisch-hinweis').forEach(function (btn) {
   }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
   els.forEach(function (el) { io.observe(el); });
 
-  // sticky Buttons erst nach dem Intro zeigen, beim Kontakt-Bereich wieder weg
+  // Sticky Buttons nach dem Intro zeigen, im Kontakt wieder ausblenden
   var sticky = document.getElementById('sticky');
   var intro = document.getElementById('start');
   var kontakt = document.getElementById('kontakt');

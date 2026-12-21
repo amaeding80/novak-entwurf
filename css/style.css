@@ -119,7 +119,7 @@ section[id] { scroll-margin-top: 64px; }
 }
 .topnav a:hover { color: var(--bordeaux); }
 
-/* Intro mit weicher Form im Hintergrund */
+/* Intro */
 .intro {
   position: relative;
   overflow: hidden;
@@ -154,15 +154,13 @@ section[id] { scroll-margin-top: 64px; }
   text-decoration: none;
   font-weight: 600;
 }
-.weiter span { display: inline-block; transition: transform .3s; }
-.weiter:hover span { transform: translateY(3px); }
 
 /* Abschnitte */
 .abschnitt { padding: clamp(64px, 10vw, 110px) 0; }
 .abschnitt-hell { background: var(--beige-hell); }
 .abschnitt-beispiel { background: var(--weiss); }
 #analyse { background: var(--beige-hell); }
-.abschnitt-rose { background: var(--weiss); } /* hieß mal rosé, jetzt hell */
+.abschnitt-rose { background: var(--weiss); }
 
 .eyebrow {
   font-size: .95rem;
@@ -389,7 +387,7 @@ section[id] { scroll-margin-top: 64px; }
 .mock-kasse dd { margin: 0; text-align: right; }
 .mock-btn-voll { display: block !important; text-align: center; }
 
-/* ---------- Beispiel - Browserfenster ---------- */
+/* Beispiel Browserfenster */
 .browser {
   border-radius: 26px;
   overflow: hidden;
@@ -423,7 +421,7 @@ section[id] { scroll-margin-top: 64px; }
   text-overflow: ellipsis;
 }
 
-/* Hintergrund läuft vom Hero weich in die Karten über */
+/* Hintergrund im Beispiel */
 .demo { background: linear-gradient(180deg, var(--beige-hell) 0%, var(--beige) 55%, var(--weiss) 100%); }
 
 .demo-nav {
@@ -487,7 +485,7 @@ section[id] { scroll-margin-top: 64px; }
   gap: 12px;
   margin: 26px 0 22px;
 }
-/* Qualifikationen als ruhige Zeile */
+/* Qualifikationen */
 .hero-trust {
   list-style: none;
   margin: 0;
@@ -521,7 +519,7 @@ section[id] { scroll-margin-top: 64px; }
   object-position: 50% 28%; /* Gesicht mittig */
 }
 
-/* Foto - schlicht, leicht gerundet */
+/* Foto */
 .hero-bild { display: flex; justify-content: center; }
 .bogen {
   display: block;
@@ -608,7 +606,7 @@ section[id] { scroll-margin-top: 64px; }
 .beispiel-mehr { margin: 28px 0 0; text-align: center; }
 .beispiel-mehr .btn { white-space: normal; text-align: center; }
 
-/* Hinweis bei Klick im Beispiel - als Toast unten */
+/* Hinweis bei Klick im Beispiel */
 .demo-hinweis {
   position: fixed;
   left: 50%;
@@ -655,16 +653,10 @@ section[id] { scroll-margin-top: 64px; }
   box-shadow: 0 10px 24px -10px rgba(160,17,47,.55);
 }
 .btn-primaer:hover { background: var(--bordeaux-dunkel); color: #fff; }
-.btn-primaer::after {
-  content: "\2192";
-  display: inline-block;
-  transition: transform .3s ease;
-}
-.btn-primaer:hover::after { transform: translateX(4px); }
 .btn-rahmen { border-color: var(--bordeaux); color: var(--bordeaux); background: transparent; }
 .btn-rahmen:hover { background: var(--beige); }
 
-/* WhatsApp bewusst nicht grün, passend zum Beige */
+/* WhatsApp-Button */
 .btn-wa {
   background: var(--beige-2);
   color: var(--bordeaux);
@@ -717,7 +709,7 @@ section[id] { scroll-margin-top: 64px; }
 .footer p { margin: 0 0 .5em; }
 .footer-klein { font-size: .8rem; opacity: .75; }
 
-/* Sticky Kontakt - Desktop: Pillen unten rechts */
+/* Sticky Kontakt */
 .sticky-kontakt {
   position: fixed;
   right: 28px;
@@ -747,7 +739,7 @@ section[id] { scroll-margin-top: 64px; }
   pointer-events: none;
 }
 
-/* Scroll Animation - nur wenn JS an */
+/* Einblenden nur mit JS */
 .js .reveal {
   opacity: 0;
   transform: translateY(18px);
@@ -763,7 +755,7 @@ section[id] { scroll-margin-top: 64px; }
 .js .reveal.sichtbar .bogen img { transform: none; }
 
 
-/* ================= Responsive ================= */
+/* Responsive */
 
 /* Tablet quer */
 @media (max-width: 1180px) {
@@ -773,12 +765,12 @@ section[id] { scroll-margin-top: 64px; }
 @media (min-width: 721px) and (max-width: 1180px) {
   .wrap { padding-right: 76px; }
 }
-/* Nachtrag: Tablet hoch sah einseitig aus, also beidseitig */
+/* Tablet hoch: seitlich Platz für die Icons */
 @media (min-width: 721px) and (max-width: 900px) {
   .wrap { padding-left: 76px; }
 }
 
-/* Nachtrag: schwebende Pillen verdecken Text - darunter nur runde Icons */
+/* schmale Fenster: nur runde Icons, damit kein Text verdeckt wird */
 @media (max-width: 1380px), (max-height: 500px) {
   .sticky-kontakt { right: 12px; bottom: 12px; gap: 12px; }
   .sticky-kontakt a {
@@ -919,7 +911,7 @@ section[id] { scroll-margin-top: 64px; }
   .demo-hinweis { bottom: 90px; }
 }
 
-/* Handy: Kurskarten im Beispiel als Wisch-Leiste - gleich wie auf der Startseite */
+/* Handy: Kurskarten als Wisch-Leiste */
 .wisch-hinweis { display: none; }
 @media (max-width: 720px) {
   .wisch-liste {
@@ -942,7 +934,7 @@ section[id] { scroll-margin-top: 64px; }
   .demo-kachel { display: flex; padding: 10px 10px 16px; }
   .demo-kachel:hover { transform: none; }
   .demo-kachel > *:not(.demo-bild) { margin: 0 8px; }
-  .demo-bild { grid-row: auto; aspect-ratio: 2 / 1; min-height: 0; margin: 0 0 12px; } /* Nachtrag: 3:1 wirkte gequetscht */
+  .demo-bild { grid-row: auto; aspect-ratio: 2 / 1; min-height: 0; margin: 0 0 12px; }
   .demo-kachel .demo-link { align-self: flex-start; margin-top: auto; }
 
   .wisch-hinweis {
@@ -959,7 +951,7 @@ section[id] { scroll-margin-top: 64px; }
   .wisch-hinweis:hover { color: var(--bordeaux); }
 }
 
-/* Buttons auf dem Handy immer einzeilig, Text + Pfeil zusammen */
+/* Buttons auf dem Handy einzeilig */
 @media (max-width: 720px) {
   .btn,
   .hero-btns .btn,
@@ -968,7 +960,7 @@ section[id] { scroll-margin-top: 64px; }
   .nur-gross { display: none; } /* "Komplette" fällt mobil weg */
 }
 
-/* Nachtrag 10.10. - iPhone SE / 320px (alles an einer Stelle) */
+/* kleine Handys ab 320px */
 @media (max-width: 360px) {
   .btn,
   .hero-btns .btn,
